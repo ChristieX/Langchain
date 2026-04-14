@@ -1,0 +1,2 @@
+HumanMessage(content="I want to request a refund for my order #1234")
+AIMessae(content="Your refund for order #1234 has been initiated.")
